@@ -1,0 +1,19 @@
+[project]
+name = "trello-mcp-server-on-cloudrun"
+version = "0.1.0"
+description = "Trello MCP server running on GCP cloud run"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=3.2,<4.0",
+    "httpx>=0.27,<1.0",
+    "pydantic-settings>=2.0,<3.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.0.3,<10.0",
+    "pytest-asyncio>=1.0,<2.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
